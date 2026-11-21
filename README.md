@@ -1,25 +1,28 @@
 # Blog Platform API
 
-A project on [Roadmap.sh](https://roadmap.sh/projects/blogging-platform-api)
+A RESTful blogging platform API built with Laravel, following the [Roadmap.sh Blogging Platform API](https://roadmap.sh/projects/blogging-platform-api) specification.
 
 ## Requirements
 
 - PHP 8.4.1 or newer
 - Composer
-- MySQL
+- MySQL (or SQLite for local/in-memory testing)
 
 ## Installation
 
-composer install
+1. **Install PHP dependencies:**
 
-Run migrations and create database:
+   ```bash
+   composer install
 
-php artisan migrate
+2. **Run migrations:**
 
+   ```bash
+   php artisan migrate
 
-## Test
+## Testing
 
 Run unit tests
 
+    ```bash
     php artisan test
-
