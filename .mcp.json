@@ -1,0 +1,12 @@
+{
+    "mcpServers": {
+        "laravel-boost": {
+            "command": "wsl.exe",
+            "args": [
+                "/home/afiori/.config/herd-lite/bin/php",
+                "/home/afiori/lampdev/blog-platform-api/artisan",
+                "boost:mcp"
+            ]
+        }
+    }
+}
