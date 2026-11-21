@@ -12,5 +12,7 @@ class PostCategory extends Model
 {
     use HasFactory;
 
+    protected $fillable = ['title'];
+
     protected $table = 'posts_categories';
 }

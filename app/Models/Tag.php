@@ -13,6 +13,7 @@ class Tag extends Model
 {
     use HasFactory;
 
+    protected $fillable = ['title'];
+
     protected $table = 'tags';
-    protected $hidden = ['pivot'];
 }
