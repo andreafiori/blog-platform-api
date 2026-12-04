@@ -14,10 +14,10 @@ class PostTagPivotModelTest extends TestCase
 
     public function test_post_tag_pivot_has_expected_table_and_fillable_attributes(): void
     {
-        $pivot = new PostTagPivot();
+        $pivot = new PostTagPivot;
 
         $this->assertSame('posts_tags_pivot', $pivot->getTable());
-        $this->assertSame(['blog_id', 'tag_id'], $pivot->getFillable());
+        $this->assertSame(['post_id', 'tag_id'], $pivot->getFillable());
     }
 
     public function test_post_tag_pivot_rows_are_created_when_attaching_tags(): void

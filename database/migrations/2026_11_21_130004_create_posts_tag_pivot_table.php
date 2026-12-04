@@ -26,6 +26,6 @@ return new class extends Migration
      */
     public function down(): void
     {
-        Schema::dropIfExists('tag_pivot');
+        Schema::dropIfExists('posts_tags_pivot');
     }
 };

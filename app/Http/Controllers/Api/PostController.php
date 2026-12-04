@@ -22,7 +22,7 @@ class PostController extends Controller
         $query = Post::query()->with(['category', 'tags']);
 
         if ($term = $request->query('term')) {
-            $like = '%' . addcslashes($term, '%_\\') . '%';
+            $like = '%'.addcslashes($term, '%_\\').'%';
 
             $query->where(function ($q) use ($like) {
                 $q->where('title', 'like', $like)
@@ -87,8 +87,6 @@ class PostController extends Controller
 
             $post->delete();
         });
-
-        $post->delete();
 
         return response()->noContent(); // 204
     }

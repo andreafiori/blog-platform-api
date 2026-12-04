@@ -7,9 +7,9 @@ use Illuminate\Database\Eloquent\Model;
 
 class PostTagPivot extends Model
 {
-     use HasFactory;
+    use HasFactory;
 
     protected $table = 'posts_tags_pivot';
 
-    protected $fillable = ['blog_id','tag_id'];
+    protected $fillable = ['post_id', 'tag_id'];
 }

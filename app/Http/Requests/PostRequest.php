@@ -19,9 +19,9 @@ class PostRequest extends FormRequest
         return [
             'title' => [...$requiredOrSometimes, 'string', 'max:255'],
             'content' => [...$requiredOrSometimes, 'string'],
-            'category' => [...$requiredOrSometimes, 'string', 'max:255'],
+            'category' => [...$requiredOrSometimes, 'string', 'max:150'],
             'tags' => ['nullable', 'array'],
-            'tags.*' => ['string', 'max:100'],
+            'tags.*' => ['string', 'max:120'],
         ];
     }
 }
