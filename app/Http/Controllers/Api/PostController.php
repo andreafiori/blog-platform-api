@@ -32,7 +32,14 @@ class PostController extends Controller
             });
         }
 
-        return PostResource::collection($query->latest()->get());
+        return PostResource::collection(
+            $query->latest()->paginate($this->perPageFor($request))
+        );
+    }
+
+    private function perPageFor(Request $request): int
+    {
+        return min(max($request->integer('per_page', 15), 1), 100);
     }
 
     public function store(PostRequest $request): JsonResponse
